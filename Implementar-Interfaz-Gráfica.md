@@ -70,5 +70,5 @@ Solo debes asignarle la respectiva función para cada botón en el evento OnClic
 ![](https://i.gyazo.com/b5ba42c270ca1b8ed99d2436ef69ea47.png)
 
 
-**Continuará (tal vez)**
+### **Continuará (tal vez)**
 
