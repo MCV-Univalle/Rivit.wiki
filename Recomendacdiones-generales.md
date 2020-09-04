@@ -1,0 +1,1 @@
+Indicaciones para implementar la interfaz y recomendaciones para escribir un código sólido.
