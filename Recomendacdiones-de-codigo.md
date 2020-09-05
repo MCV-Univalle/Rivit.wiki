@@ -69,4 +69,5 @@ Otras recomendaciones:
 * Evitar al máximo usar comentarios.
 * Si sientes que tu función está quedando muy larga, es un buen indicativo de que hay que hacer algo...
 * Si sientes que tu clase tiene demasiadas responsabilidades, es un buen indicio de que hay que cambiar algo... investiguen sobre el principio de una única responsabilidad, o bien, preguntenme a mí.
-* Es normal que a la primera el código no quede muy pulcro, así que si están programando con prisa se puede esperar un código no tan organizado. Sin embargo, es una buena práctica pulir el código poco a poco a medida que pasa el tiempo. Tanto por el bien de ustedes, como el de las personas que alguna vez vayan a tocar su código.
+* Es normal que a la primera el código quede desorgenado. Si programaron algo con prisa se puede esperar un código desorganizado, pero no tienen que preocuparse mucho por eso. Sin embargo, es una buena práctica pulir el código poco a poco a medida que pasa el tiempo. Tanto por el bien de ustedes, como el de las personas que alguna vez vayan a tocar su código.
+* No importa si escriben su código en inglés o en español, pero sean constantes. Osea, si están escribiendo en español, escriban todo en español.
