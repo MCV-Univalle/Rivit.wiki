@@ -1,4 +1,6 @@
 # Algunos conceptos básicos de C# (y Unity)
+### Namespace
+Utilicen un namespace para todos los scripts de su juego.
 
 ### SerializeField
 Siguiendo la teoría de la programación orientada a objetos, las variables deben ser privadas. Pero al poner las variables privadas ya no puedo acceder a ellas mediante el editor de Unity. ¿Qué debería hacer? 
