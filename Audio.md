@@ -16,3 +16,11 @@ Para reproducir un audio en específico de los que ya están agregados a la bibl
 ```
 SFXManager.PlayAudio("Correct");
 ```
+
+## Agregar más audios a la biblioteca de audios
+
+Agreguen los audios dentro de Assets/Audio/SFX y ponganle un nombre al archivo fácil de diferenciar. Ahora abran el prefab de SFX y buscan el componente  AudioManager que contiene un diccionario de todos los audios. A la izquierda está el nombre del audio, y a la derecha la referencia al archivo del audio.
+
+![](https://i.gyazo.com/e4074cb0cce9d14c10b0015175759e2b.png)
+
+Sólamente cliqueen el botoncito del "+" y arrastren el nuevo audio y asígnenle un nombre.
